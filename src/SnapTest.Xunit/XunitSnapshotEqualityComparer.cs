@@ -20,7 +20,7 @@ namespace SnapTest.Xunit
 
                 Assert.Equal(snapshottedValueSerialized, actualValueSerialized);
 
-                throw new EqualException(snapshottedValueSerialized, actualValueSerialized); // Just in case Assert.Equal didn't throw...
+                throw EqualException.ForMismatchedValues(snapshottedValueSerialized, actualValueSerialized); // Just in case Assert.Equal didn't throw...
             }
 
             return true;
