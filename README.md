@@ -2,7 +2,7 @@
 
 ![Build and Test](https://github.com/chrisg2/snaptest-dotnet/workflows/Build%20and%20Test/badge.svg) ![Test Examples](https://github.com/chrisg2/snaptest-dotnet/workflows/Test%20Examples/badge.svg)
 
-This is snaptest-dotnet, a tool to enable effective snapshot testing with .NET Core and .NET Framework. Packages for working with either [NUnit](https://nunit.org) or [xUnit.net](https://xunit.net) test frameworks are available.
+This is snaptest-dotnet, a tool to enable effective snapshot testing with .NET Core and .NET Framework. Packages for working with either [NUnit](https://nunit.org) or [xUnit.net v3](https://xunit.net) test frameworks are available.
 
 Treat this as experimental status. This means (amongst other things) that the interfaces and classes exposed from the SnapTest namespace are subject to change. If you are interested in using this library and the potential for changes is problematic for you then get in touch and we can discuss.
 

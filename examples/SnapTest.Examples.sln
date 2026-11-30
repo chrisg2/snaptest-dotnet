@@ -9,7 +9,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Model", "Model\Model.csproj
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SnapTest.Examples", "SnapTest.Examples\SnapTest.Examples.csproj", "{D6EE31C0-C35C-4E6D-9A9B-03A208B82B5A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SnapTest.Xunit.Examples", "SnapTest.Xunit.Examples\SnapTest.Xunit.Examples.csproj", "{6D70341A-8053-4080-9CA3-A91BF206CD59}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SnapTest.Xunit.v3.Examples", "SnapTest.Xunit.v3.Examples\SnapTest.Xunit.v3.Examples.csproj", "{6D70341A-8053-4080-9CA3-A91BF206CD59}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

@@ -7,19 +7,17 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
-    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.v3" Version="4.0.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="4.0.1">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
-    <PackageReference Include="SnapTest" Version="0.0.2-alpha" />
-    <PackageReference Include="SnapTest.Xunit" Version="0.0.1-alpha" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\Model\Model.csproj" />
     <ProjectReference Include="..\..\src\SnapTest\SnapTest.csproj" />
-    <ProjectReference Include="..\..\src\SnapTest.Xunit\SnapTest.Xunit.csproj" />
+    <ProjectReference Include="..\..\src\SnapTest.Xunit.v3\SnapTest.Xunit.v3.csproj" />
   </ItemGroup>
 
 </Project>
