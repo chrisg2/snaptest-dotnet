@@ -6,10 +6,9 @@
     <Authors>chrisg2</Authors>
     <RepositoryUrl>https://github.com/chrisg2/snaptest-dotnet</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageDescription>SnapTest.Xunit part of snaptest-dotnet, a tool to enable effective snapshot testing with .NET Core and .NET Framework. This package provides support for snapshot testing in Xunit tests.</PackageDescription>
+    <PackageDescription>SnapTest.Xunit part of snaptest-dotnet, a tool to enable effective snapshot testing with .NET Core and .NET Framework. This package provides support for snapshot testing in Xunit v3 tests.</PackageDescription>
 
-    <!-- <TargetFramework>netcoreapp2.1</TargetFramework> -->
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFramework>net8.0</TargetFramework>
 
     <IsTestProject>false</IsTestProject>
 
@@ -18,11 +17,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="xunit" Version="2.9.3" />
+    <ProjectReference Include="..\SnapTest\SnapTest.csproj" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\SnapTest\SnapTest.csproj" />
+    <PackageReference Include="xunit.v3.assert" Version="4.0.3" />
+    <PackageReference Include="xunit.v3.extensibility.core" Version="4.0.3" />
   </ItemGroup>
 
 </Project>

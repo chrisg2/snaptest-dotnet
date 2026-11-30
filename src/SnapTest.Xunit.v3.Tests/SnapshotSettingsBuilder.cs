@@ -9,7 +9,7 @@ namespace SnapTest.Xunit.Tests
         #region Tests verifying behavior of SnapshotSettingsBuilder.Build().SnapshotDirectoryPath
         [Fact]
         public void Default_SnapshotDirectoryPath_in_Fact_ends_with_source_directory()
-            => Assert.EndsWith(Path.Combine("SnapTest.Xunit.Tests", "_snapshots"), SnapshotSettings.GetBuilder().Build().SnapshotDirectoryPath);
+            => Assert.EndsWith(Path.Combine("SnapTest.Xunit.v3.Tests", "_snapshots"), SnapshotSettings.GetBuilder().Build().SnapshotDirectoryPath);
 
         [Theory]
 		[InlineData(1)]
@@ -19,7 +19,7 @@ namespace SnapTest.Xunit.Tests
             // Avoid warning xUnit1026: Theory method 'Snapshot_works_in_Theory_test' on test class 'TestAttributes' does not use parameter 'arg'
             arg = arg * -1;
 
-            Assert.EndsWith(Path.Combine("SnapTest.Xunit.Tests", "_snapshots"), SnapshotSettings.GetBuilder().Build().SnapshotDirectoryPath);
+            Assert.EndsWith(Path.Combine("SnapTest.Xunit.v3.Tests", "_snapshots"), SnapshotSettings.GetBuilder().Build().SnapshotDirectoryPath);
         }
 
         [Theory]
@@ -30,7 +30,7 @@ namespace SnapTest.Xunit.Tests
         {
             var builder = SnapshotSettings.GetBuilder();
             builder.WithSettings(_ => _.SnapshotSubdirectory = snapshotSubdirectory);
-            Assert.EndsWith(Path.Combine("SnapTest.Xunit.Tests", snapshotSubdirectory ?? string.Empty), builder.Build().SnapshotDirectoryPath);
+            Assert.EndsWith(Path.Combine("SnapTest.Xunit.v3.Tests", snapshotSubdirectory ?? string.Empty), builder.Build().SnapshotDirectoryPath);
         }
 
         [Fact]

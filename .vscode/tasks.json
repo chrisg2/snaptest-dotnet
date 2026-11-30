@@ -116,12 +116,12 @@
             "problemMatcher": "$msCompile"
         },
         {
-            "label": "build SnapTest.Xunit.Tests",
+            "label": "build SnapTest.Xunit.v3.Tests",
             "command": "dotnet",
             "type": "shell",
             "args": [
                 "build",
-                "${workspaceFolder}/src/SnapTest.Xunit.Tests/SnapTest.Xunit.Tests.csproj",
+                "${workspaceFolder}/src/SnapTest.Xunit.v3.Tests/SnapTest.Xunit.v3.Tests.csproj",
                 "/property:GenerateFullPaths=true",
                 "/consoleloggerparameters:NoSummary"
             ],
